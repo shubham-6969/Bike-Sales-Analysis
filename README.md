@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./Bike%20Sales%20Dashboard.png" alt="Bike Sales Analysis Dashboard" width="100%">
+<img src="/Asset/Bike%20Sales%20Dashboard.png" alt="Bike Sales Analysis Dashboard" width="100%">
 
 **An End-to-End Bike Sales Data Analysis Project Using Microsoft Excel**
 
